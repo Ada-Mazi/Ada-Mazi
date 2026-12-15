@@ -2,7 +2,7 @@
 
 ### Cloud & DevOps Engineer | AWS Certified | Docker, Shell, Python
 
-I build and deploy applications on AWS and automate infrastructure work with shell scripts, Python and containers. My projects below range from self-service environments with automatic cleanup to deployments that refuse to ship when the host is unhealthy.
+I build and deploy applications on AWS and automate infrastructure work with shell scripts, Python and containers. The three DevOps projects below were group projects from the HNG DevOps internship, ranging from self-service environments with automatic cleanup to deployments that refuse to ship when the host is unhealthy.
 
 - 🌱 Currently: preparing for the AWS Certified Solutions Architect – Associate exam (planned for 2027)
 - 🔭 Working on: personal cloud automation projects and responsive web apps
@@ -38,6 +38,8 @@ I build and deploy applications on AWS and automate infrastructure work with she
 ---
 
 ## DevOps Projects ⚙️
+
+*Group projects from the HNG DevOps internship.*
 
 ### [DevOps Sandbox Platform](https://github.com/Ada-Mazi/devops-sandbox)
 A self-service platform that spins up isolated, temporary Docker environments. Nginx routes traffic to each one, a cleanup daemon destroys them when their time limit expires, a health poller watches them, and a REST API controls it all. Outage simulation lets you break an environment on purpose and watch it recover.
